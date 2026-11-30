@@ -1,0 +1,22 @@
+# Configuração local com IDs de tenant / workspaces: nunca versionar
+config/ambiente.local.json
+.env
+.env.*
+
+# Saídas dos scripts (exportações, snapshots de roles, consultas)
+exports/
+*_fresh/
+roles_antes_*.json
+roles_depois_*.json
+*.out
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# SO / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

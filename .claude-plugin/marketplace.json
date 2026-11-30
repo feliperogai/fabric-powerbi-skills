@@ -1,0 +1,13 @@
+{
+  "name": "fabric-powerbi-skills",
+  "owner": {
+    "name": "feliperogai"
+  },
+  "plugins": [
+    {
+      "name": "fabric-powerbi-skills",
+      "source": "./",
+      "description": "Skills de Microsoft Fabric e Power BI (acessos, modelos, relatórios, validação, governança)."
+    }
+  ]
+}

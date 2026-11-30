@@ -1,0 +1,9 @@
+{
+  "name": "fabric-powerbi-skills",
+  "version": "0.1.0",
+  "description": "Skills para o dia a dia de dados com Microsoft Fabric e Power BI: acessos e OneLake, organização de modelos semânticos, medidas HTML, edição de relatórios PBIR, validação no lakehouse, governança dev → prod, conexões, documentação e mensagens.",
+  "author": {
+    "name": "feliperogai"
+  },
+  "keywords": ["fabric", "power-bi", "dax", "onelake", "direct-lake", "pbir", "semantic-model"]
+}

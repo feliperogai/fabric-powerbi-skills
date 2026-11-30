@@ -1,0 +1,21 @@
+{
+  "_comentario": "Copie para ambiente.local.json (ignorado pelo Git) e preencha. Os scripts leem este arquivo; variaveis de ambiente FABRIC_* tem prioridade.",
+  "tenant_id": "00000000-0000-0000-0000-000000000000",
+  "az_cli": "C:\\Program Files\\Microsoft SDKs\\Azure\\CLI2\\wbin\\az.cmd",
+  "workspaces": {
+    "bi_dev": "00000000-0000-0000-0000-000000000000",
+    "bi_prd": "00000000-0000-0000-0000-000000000000",
+    "lakehouse_gold": "00000000-0000-0000-0000-000000000000"
+  },
+  "lakehouses": {
+    "gold": "00000000-0000-0000-0000-000000000000"
+  },
+  "apps": {
+    "prd": "00000000-0000-0000-0000-000000000000"
+  },
+  "sql_endpoint": {
+    "server": "xxxxxxxx.datawarehouse.fabric.microsoft.com",
+    "database": "lk_gold"
+  },
+  "guest_upn_sufixo": "#EXT#@seutenant.onmicrosoft.com"
+}
