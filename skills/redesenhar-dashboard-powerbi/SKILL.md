@@ -1,13 +1,13 @@
 ---
 name: redesenhar-dashboard-powerbi
-description: Use quando o usuário pede para "melhorar", "deixar mais organizado / mais fácil de entender", "ser criativo" ou "deixar mais bonito" um dashboard Power BI existente (NPS, Aging, RDO, One Page, Processo Preso) ou para montar um dashboard simples novo a partir de uma tabela.
+description: Use quando o usuário pede para "melhorar", "deixar mais organizado / mais fácil de entender", "ser criativo" ou "deixar mais bonito" um dashboard Power BI existente ou para montar um dashboard simples novo a partir de uma tabela.
 ---
 
 # Redesenhar dashboard Power BI
 
 ## Princípio
 
-Melhorar = **mais claro para quem lê**, com os mesmos números. O "antes" fica guardado, o "depois" é construído ao lado, e nada que o usuário usa hoje some sem ele decidir.
+Melhorar = **mais claro para quem lê**, com os mesmos números. O "antes" fica guardado, o "depois" é construído ao lado, e nada que os leitores usam hoje some sem o dono decidir.
 
 ## Fluxo
 
@@ -17,20 +17,20 @@ Melhorar = **mais claro para quem lê**, com os mesmos números. O "antes" fica 
 4. **Construir em _dev**: páginas novas e páginas antigas **ocultas como backup** (`HiddenInViewMode`), não apagadas.
 5. **Validar**: totais das páginas novas = totais das antigas; todas as páginas sem erro; prints para o usuário ver.
 
-## Diretrizes visuais (preferências do usuário)
+## Diretrizes visuais
 
 - **Hierarquia por página**: linha de KPIs (big numbers) → tendência → detalhe (tabela ou pareto).
 - **Menos "quadriculado"**: sem sombras, sem bordas cinzas em volta de cada visual, espaçamento uniforme, alinhamento em grade.
-- **Filtros** em uma coluna ou faixa alinhada, mesma altura (55), mesmo espaçamento, sem borda; no canto, a data de atualização do modelo.
+- **Filtros** em uma coluna ou faixa alinhada, mesma altura, mesmo espaçamento, sem borda; no canto, a data de atualização do modelo.
 - **Título da página** centralizado na mesma linha do logo.
 - **HTML Content** para tabelas ricas, paretos com barras, cards com farol e listas com "+N". Respeite o limite de 30k caracteres (skill `medidas-html-powerbi`).
-- **Cores com significado**: verde/vermelho só para bom/ruim; explique o critério (meta, média) ou não use. Se o usuário pedir "só uma linha simples", não acrescente média nem anotação.
+- **Cores com significado**: verde/vermelho só para bom/ruim; explique o critério (meta, média) ou não use. Se pedirem "só uma linha simples", não acrescente média nem anotação.
 - **Fontes legíveis**: cards do dia com fonte maior; drill de semana/mês com menos rótulos.
-- **Textos**: títulos que dizem o que o visual responde; sem subtítulo e descrição longa se o usuário pedir para remover.
+- **Textos**: títulos que dizem o que o visual responde; sem subtítulo e descrição longa se pedirem para remover.
 
 ## Dashboard simples a partir de uma tabela
 
-Para "um BI simples": uma página com a tabela bem formatada (busca por chave, filtro "hoje"), 2 a 4 cards no topo e nada além do pedido. Sem medida, se o usuário disser "nem precisa de medida".
+Para "um BI simples": uma página com a tabela bem formatada (busca por chave, filtro "hoje"), 2 a 4 cards no topo e nada além do pedido. Sem medida, quando a tabela já basta.
 
 ## Entrega
 

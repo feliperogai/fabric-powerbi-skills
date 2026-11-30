@@ -34,7 +34,7 @@ Se a conexão do modelo for **identidade fixa** (conexão de nuvem com conta de 
 ## Regras
 
 - Escopo é **só o que foi pedido**: liberou um usuário, não adicione outros leitores "por coerência". Se notar outros sem acesso, pergunte.
-- Prefira **adicionar a uma role existente** que já cobre exatamente as tabelas. Crie role nova só quando nenhuma cobre a tabela, com nome do dashboard (`processoPreso`, `assistPay`).
+- Prefira **adicionar a uma role existente** que já cobre exatamente as tabelas. Crie role nova só quando nenhuma cobre a tabela, com o nome do dashboard ou da área (`vendas`, `financeiro`).
 - Nunca use `ReadAll` no lakehouse para "resolver rápido": isso joga o usuário na `DefaultReader` (`*`) e ele passa a ver o lakehouse inteiro.
 - Nunca use o PUT em lote de `dataAccessRoles`: ele substitui todas as roles. Use o POST de role única com `If-Match` (etag), como o script faz.
 - Não clique em "Solicitar acesso" nem altere grupos do Entra sem aprovação.
@@ -47,7 +47,7 @@ Se a conexão do modelo for **identidade fixa** (conexão de nuvem com conta de 
 | Usuário no app, visual "não foi possível carregar" | Faltam as camadas 3 e 4 (Direct Lake SSO) |
 | Usuário vê alguns visuais e outros não | Uma das tabelas do modelo não está em nenhuma role dele |
 | Excel / consulta externa: "credenciais inválidas" | Usuário de dois tenants (membro em um, convidado no outro): precisa entrar com a conta do tenant certo. O compartilhamento entre tenants depende do admin |
-| Usuário não cria notebook mas edita | Falta licença ou capacidade para criar item no workspace, ou a função dele é Contributor sem permissão no tenant. Não o coloque em grupo que dá acesso a todos os workspaces sem avaliar a governança |
+| Usuário edita notebook mas não cria | Configuração do tenant limita quem cria itens do Fabric (grupo de segurança), ou falta capacidade no workspace. Não o coloque em grupo amplo sem avaliar a governança (skill `governanca-workspaces-fabric`) |
 
 ## Resposta padrão ao usuário (curta)
 

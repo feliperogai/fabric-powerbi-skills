@@ -1,13 +1,13 @@
 ---
 name: documentacao-tecnica-indicador
-description: Use quando o usuário pede a documentação técnica de um indicador ou dashboard (NPS, Aging, Taxa de Contato etc.) seguindo um documento modelo .docx existente, com prints do modelo semântico, do pipeline e do relatório.
+description: Use quando o usuário pede a documentação técnica de um indicador ou dashboard seguindo um documento modelo .docx existente, com prints do modelo semântico, do pipeline e do relatório.
 ---
 
 # Documentação técnica de indicador (seguindo o modelo)
 
 ## Princípio
 
-O documento novo é **idêntico em estrutura** ao modelo que o usuário passou (seções, ordem, estilos, tabelas, cabeçalho e rodapé). Muda só o conteúdo. Os prints são **telas reais**, nunca ilustrações inventadas.
+O documento novo é **idêntico em estrutura** ao documento modelo (seções, ordem, estilos, tabelas, cabeçalho e rodapé). Muda só o conteúdo. Os prints são **telas reais**, nunca ilustrações inventadas.
 
 ## Fluxo
 

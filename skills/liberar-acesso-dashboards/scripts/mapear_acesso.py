@@ -3,7 +3,7 @@
 Para cada relatorio: modelo semantico -> leitura no modelo? -> conexao (SSO ou identidade fixa)
 -> lakehouse de origem -> tabelas usadas -> roles do OneLake que cobrem cada tabela -> usuario esta nelas?
 
-uso: python -I mapear_acesso.py --app "<nome do app>" --usuario email@empresa.com [--relatorios "BACKLOG,PRODUTIVIDADE"]
+uso: python -I mapear_acesso.py --app "<nome do app>" --usuario email@empresa.com [--relatorios "VENDAS,ESTOQUE"]
 """
 import argparse
 import base64

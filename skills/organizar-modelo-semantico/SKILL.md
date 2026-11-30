@@ -5,7 +5,7 @@ description: Use quando o pedido é "organizar", "deixar padrão", "esconder o q
 
 # Organizar modelo semântico existente sem quebrar o relatório
 
-Complementa a skill `modelo-semantico-fabric` (padrões para medidas **novas**). Esta cuida de **reorganizar** o que já existe.
+Complementa a skill `modelo-semantico-padrao` (padrões para medidas **novas**). Esta cuida de **reorganizar** o que já existe.
 
 ## Princípio
 
@@ -22,7 +22,7 @@ Complementa a skill `modelo-semantico-fabric` (padrões para medidas **novas**).
 ## Layout de pastas (displayFolder)
 
 ```
-01. <tema>            ← um tema por assunto (Backlog, Assertividade, CRM...)
+01. <tema>            ← um tema por assunto (Vendas, Estoque, Atendimento...)
    Quantidade / Percentual / Tempo médio (h) / Média / Valor (R$) / Acumulado no ano
                       ← subpastas por tipo só quando o tema tem mais de 6 medidas
 90. Visuais (HTML e textos)\<página>
@@ -30,11 +30,11 @@ Complementa a skill `modelo-semantico-fabric` (padrões para medidas **novas**).
 ```
 
 - Descrição (`///`) em **toda** medida, coluna e tabela. Mantenha as que já existem.
-- Oculte: chaves (`CHAVE_*`, IDs), colunas de ordenação, colunas numéricas de fato (o modelo usa só medidas explícitas) e colunas técnicas de carga (`ATUALIZACAO`, `JOIN_*`).
+- Oculte: chaves (`id_*`, `chave_*`, `sk_*`), colunas de ordenação, colunas numéricas de fato (o modelo usa só medidas explícitas) e colunas técnicas de carga (`dt_atualizacao`, `dt_carga`, colunas de join).
 - "Oculte o que não usa" = toda coluna que o relatório não usa diretamente, mais as medidas sem uso (na pasta 99).
 - Colunas de fato ganham pasta por assunto.
 
-## Renomear (só quando pedido: "minúsculo com _")
+## Renomear (só quando pedido, ex.: "tudo minúsculo com _")
 
 - Renomeie **medidas e tabelas criadas no DAX**, não colunas da fonte (a não ser que o usuário peça).
 - snake_case sem acento, `%` → `pct`, tire prefixos `1. `.

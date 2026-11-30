@@ -7,20 +7,20 @@ description: Use quando estiver prestes a fazer qualquer alteração em itens do
 
 ## Regra de ouro
 
-**Trabalhe só em dev (`*_dev` / `*_bi_dev`).** Produção é publicada pelo dono do ambiente, pelo Git ou pelo pipeline de implantação. Mesmo quando a correção "é só uma linha", entregue em dev e diga o que falta levar.
+**Trabalhe só em dev (workspaces e itens `*_dev`).** Produção é publicada pelo dono do ambiente, pelo Git ou pelo pipeline de implantação. Mesmo quando a correção "é só uma linha", entregue em dev e diga o que falta levar.
 
-Exceção: o usuário diz explicitamente "pode corrigir direto em produção". Vale para aquele pedido, não para os próximos.
+Exceção: o dono do ambiente diz explicitamente "pode corrigir direto em produção". Vale para aquele pedido, não para os próximos.
 
 ## O que nunca fazer sem ordem explícita
 
 | Ação | Por quê |
 |---|---|
-| Editar notebook | Notebooks e lakehouse são de outro time. "Faça a proposta" **não** autoriza mexer em notebook. Entregue no modelo/relatório |
-| Apagar qualquer coisa | "Não apague nada, só organize." Mova para backup / "99. Sem uso" / página oculta |
-| Mexer em dados de planilha de apoio (SharePoint, dm_auxiliares) | São dados do negócio |
+| Editar notebook ou pipeline de dados para entregar um recurso de relatório | A camada de dados costuma ter outro dono. Aprovar uma proposta **não** autoriza mexer em notebook. Entregue no modelo/relatório e peça o dado ao dono |
+| Apagar qualquer coisa | Organizar não é apagar. Mova para backup / "99. Sem uso" / página oculta |
+| Mexer em planilhas de apoio (SharePoint, Excel de parâmetros) | São dados do negócio, mantidos pelas áreas |
 | Mudar roles, conexões, permissões, grupos, configurações do tenant | Recurso compartilhado: peça aprovação |
-| Enviar e-mail ou mensagem | Escreva o texto; quem envia é o usuário |
-| Clicar em "Solicitar acesso" ou fazer login | Logins e senhas são do usuário |
+| Enviar e-mail ou mensagem | Escreva o texto; quem envia é a pessoa |
+| Clicar em "Solicitar acesso" ou fazer login | Logins e senhas são da pessoa |
 
 ## Fluxo padrão
 

@@ -3,8 +3,8 @@
 ALTERA RECURSO COMPARTILHADO: rode so depois do "sim" explicito do usuario.
 
 uso:
-  python -I onelake_roles.py --ws <ws_lakehouse> --lakehouse <id> --object-id <oid> --roles backlog,produtividade
-  python -I onelake_roles.py ... --criar-role processoPreso:/Tables/fato/processo_saldo_preso[,/Tables/fato/outra]
+  python -I onelake_roles.py --ws <ws_lakehouse> --lakehouse <id> --object-id <oid> --roles vendas,estoque
+  python -I onelake_roles.py ... --criar-role financeiro:/Tables/fato/contas_receber[,/Tables/fato/outra]
 
 Gera roles_antes_<data>.json e roles_depois_<data>.json na pasta atual (o "antes" e o seu desfazer).
 """

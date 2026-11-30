@@ -24,19 +24,19 @@ Referência a campo: `{"Measure": {"Expression": {"SourceRef": {"Entity": "Medid
 3. `deploy_item.py` em _dev (aborta se alguém mexeu depois da exportação).
 4. Conferir no navegador, de preferência com captura de tela.
 
-## Regras do usuário
+## Regras de escopo
 
-- **Só o que foi pedido, na página pedida.** "Em nenhum momento falei para aplicar na página 6." Se a mudança parecer útil em outras páginas, pergunte.
+- **Só o que foi pedido, na página pedida.** Se a mudança parecer útil em outras páginas, pergunte antes de replicar.
 - **Não clique em slicers no navegador**: o Power BI salva o estado do slicer do usuário. Navegar entre páginas pode.
-- Quando o usuário ajustou algo à mão ("dei uma ajustada"), **exporte de novo** antes de qualquer patch e preserve o ajuste.
+- Quando alguém ajustou algo à mão no relatório, **exporte de novo** antes de qualquer patch e preserve o ajuste.
 - Página nova solicitada pelo usuário: crie no relatório; não altere notebook nem lakehouse para isso.
 
 ## Receitas
 
 | Pedido | Como |
 |---|---|
-| Filtros alinhados "na altura 55" | Todos os slicers com height 55, mesmo x, espaçamento vertical igual; reduza a página se sobrar espaço |
-| Filtro fixo invisível ("filtrar REGIME por Importação sem o usuário ver") | Filtro de página ou relatório com `isHiddenInViewMode`/`isLockedInViewMode`, ou slicer oculto já filtrado |
+| Filtros alinhados e do mesmo tamanho | Todos os slicers com a mesma height, mesmo x, espaçamento vertical igual; reduza a página se sobrar espaço |
+| Filtro fixo invisível (filtrar por um valor sem o leitor ver nem alterar) | Filtro de página ou relatório com `isHiddenInViewMode`/`isLockedInViewMode`, ou slicer oculto já filtrado |
 | Slicer só com "Sim" e "Não" | Filtro do visual excluindo BLANK |
 | Tirar borda e sombra de todos os filtros | `visualContainerObjects.border/dropShadow show=false` em todos os slicers de todas as páginas |
 | Replicar ajuste de uma página nas outras | Leia os `objects` da página de referência e copie só essas propriedades |

@@ -15,7 +15,7 @@ O resultado de uma medida **não pode passar de ~32.766 caracteres**. Acima diss
 
 ## Padrão de construção
 
-1. **Estilo uma vez, classes nas linhas.** Um bloco `<style>` no topo com classes curtas e escopo por prefixo (`.bk td`, `.ft .z`). Nunca `style='...'` repetido em cada linha. Essa troca sozinha reduziu de 152k para 31k e de 82k para 20k.
+1. **Estilo uma vez, classes nas linhas.** Um bloco `<style>` no topo com classes curtas e escopo por prefixo (`.bk td`, `.ft .z`). Nunca `style='...'` repetido em cada linha. Essa troca sozinha costuma reduzir a medida em 60% a 80%.
 2. **Tags curtas**: `<b>`, `<u>`, `<em>`, `<s>`, `<i>` reestilizados via CSS no lugar de `<span class=...>`. Feche só o necessário (`<td>` sem `</td>` é válido).
 3. **SVG**: um `<path>` por cor com vários retângulos (`M x y h w v h h-w z`) em vez de um `<rect>` por barra. Sem `<title>` por barra.
 4. **Tooltip só onde corta**: `title='...'` apenas quando `LEN(texto) > limite`.
@@ -29,8 +29,8 @@ VAR _LIM = 30000
 VAR _n =
     ADDCOLUMNS (
         _top,
-        "@n", ROWNUMBER ( _top, ORDERBY ( [DT], DESC, [PROCESSO], ASC ) ),
-        "@html", "<tr><td>" & [PROCESSO] & "<td>" & [CLIENTE]
+        "@n", ROWNUMBER ( _top, ORDERBY ( [DATA], DESC, [ID], ASC ) ),
+        "@html", "<tr><td>" & [ID] & "<td>" & [CLIENTE]
     )
 VAR _len = ADDCOLUMNS ( _n, "@len", LEN ( [@html] ) )
 VAR _vis =
@@ -48,8 +48,8 @@ A tabela mostra menos linhas em vez de quebrar e avisa o usuário no cabeçalho.
 | Problema | Solução usada |
 |---|---|
 | Clique na barra abre o detalhe da barra errada | Área clicável do tamanho exato da barra, na ordem do eixo; confira o índice |
-| "+7 motivos" escondidos | `<details><summary>` (popup nativo, sem JS) ou lista completa com scroll |
-| Desfoque no zoom / scroll borrado | Evite `transform: scale`; use unidades responsivas e fonte maior; se o usuário aceitar o desfoque só no zoom, não insista |
+| Lista com "+N itens" escondidos | `<details><summary>` (popup nativo, sem JS) ou lista completa com scroll |
+| Desfoque no zoom / scroll borrado | Evite `transform: scale`; use unidades responsivas e fonte maior; se o desfoque aparecer só no zoom do navegador, avise e não insista |
 | Hover não funciona | O visual não roda JS: use `:hover` em CSS puro |
 | Texto cortado | `max-width` + `text-overflow:ellipsis` + `title` só no texto longo |
 
