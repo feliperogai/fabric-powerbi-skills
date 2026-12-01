@@ -20,7 +20,7 @@ Scripts em `scripts/` que falam com as APIs do Fabric, do Power BI e do Graph us
 | Ver a definição de um modelo ou relatório (TMDL / PBIR) | `python -I scripts/export_item.py <ws> <item> <pasta>` |
 | Publicar uma alteração em item de **dev** | `python -I scripts/deploy_item.py <ws> <item> --baseline <pasta> --patch <patch.py> [--refresh]` |
 | Conferir valor de medida / reproduzir erro de visual | `python -I scripts/dax_query.py consulta.dax <model_id>` |
-| Validar contra a fonte (T-SQL no SQL endpoint) | `powershell -File scripts/sql_endpoint.ps1 -File consulta.sql` |
+| Validar contra a fonte (T-SQL no SQL endpoint) | `powershell -File scripts/sql_endpoint.ps1 -File consulta.sql [-Server ...] [-Database lk_x]` (é `-Database`, não `-Db`: `-db` conflita com o alias de `-Debug`) |
 | Chamada avulsa (apps, usuários, roles) | `from fabric_api import fabric, pbi, graph, listar` |
 
 ## Endpoints mais usados
